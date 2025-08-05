@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amaete Venture Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header {
+  background-color: var(--color-primary-bg);
+  padding-top: 16px;
+  padding-bottom: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border-light);
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.header__logo-img {
+  width: 84px;
+  height: 44px;
+}
+.header__nav-list {
+  display: flex;
+  gap: 32px;
+}
+.header__nav-list a {
+  font-size: 16px;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+.header__nav-list a:hover {
+  color: var(--color-accent);
+}
+.header__cta-button {
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  color: var(--color-text-light);
+  padding: 4px 10px;
+  border-radius: 100px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  display: inline-block;
+  text-align: center;
+  transition: background-color 0.3s, color 0.3s;
+}
+.header__cta-button:hover {
+  background-color: var(--color-text-light);
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+  }
+}
+
+/* CSS for section section:hero */
+.hero {
+  background-image: url('images/329877eb37c18a1632fe89a60dbb8c00589ce366.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 900px;
+  display: flex;
+  align-items: center;
+}
+.hero__content {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.hero__title {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 500;
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 768px) {
+  .hero {
+    min-height: 600px;
+  }
+  .hero__title {
+    font-size: 48px;
+  }
+}
+
+/* CSS for section section:problem */
+.problem__content {
+  display: flex;
+  flex-direction: column;
+  gap: 97.5px; /* 5179.5 - (4909.5 + 238 + 24) = 108px, but figma gap is 32px + 8px padding + 8px padding. Let's use a larger gap. */
+}
+.problem__header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.problem__features {
+  display: flex;
+  gap: 24px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.problem__feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+.problem__feature-icon {
+  width: 48px;
+  height: 48px;
+}
+.problem__image {
+  border-radius: 16px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 768px) {
+  .problem__features {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:cofounding */
+.cofounding__content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.cofounding__header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.cofounding__features {
+  display: flex;
+  gap: 24px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.cofounding__feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+.cofounding__image {
+  border-radius: 16px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 1024px) {
+  .grid-two-col {
+    grid-template-areas: "text" "image";
+  }
+  .cofounding__image-wrapper {
+    grid-area: image;
+  }
+  .cofounding__content {
+    grid-area: text;
+  }
+}
+@media (max-width: 768px) {
+  .cofounding__features {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:what-we-do */
+.what-we-do__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.what-we-do__title {
+  text-align: center;
+}
+.what-we-do__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+}
+.what-we-do__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+.what-we-do__icon {
+  width: 48px;
+  height: 48px;
+}
+.what-we-do__item-title {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 1024px) {
+  .what-we-do__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .what-we-do__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CSS for section section:why-stand-out */
+.why-stand-out__content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.why-stand-out__header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.why-stand-out__features {
+  display: flex;
+  gap: 24px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.why-stand-out__feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+.why-stand-out__feature-icon {
+  width: 48px;
+  height: 48px;
+}
+.why-stand-out__image {
+  border-radius: 16px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 768px) {
+  .why-stand-out__features {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:portfolio */
+.portfolio__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.portfolio__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  max-width: 768px;
+}
+.portfolio__tagline {
+  font-weight: 600;
+}
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  width: 100%;
+}
+.portfolio__column {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.portfolio-card {
+  background-color: var(--color-primary-bg);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.portfolio-card__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.portfolio-card__content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+.portfolio-card__title {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.4;
+}
+@media (max-width: 1024px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+  .portfolio__column {
+    gap: 36px;
+  }
+}
+
+/* CSS for section section:team */
+.team-member {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 900px;
+}
+.team-member__content {
+  padding: 64px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.team-member__title {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 500;
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.team-member__image-wrapper {
+  width: 100%;
+  height: 100%;
+}
+.team-member__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.team-member--text-right {
+  grid-template-areas: "image content";
+}
+.team-member--text-right .team-member__image-wrapper {
+  grid-area: image;
+}
+.team-member--text-right .team-member__content {
+  grid-area: content;
+}
+@media (max-width: 1024px) {
+  .team-member {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .team-member--text-right {
+    grid-template-areas: "content" "image";
+  }
+  .team-member__image-wrapper {
+    min-height: 400px;
+  }
+  .team-member__title {
+    font-size: 48px;
+  }
+}
+@media (max-width: 768px) {
+  .team-member__content {
+    padding: 48px 24px;
+  }
+}
+
+/* CSS for section section:cta */
+.cta {
+  background-image: url('images/ef69a3b83b27d3f4445bd4b97281099b9bc32fe4.png');
+  background-size: cover;
+  background-position: center;
+}
+.cta__container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 768px;
+}
+.cta__button {
+  background-color: var(--color-text-light);
+  border: 1px solid var(--color-text-light);
+  color: var(--color-text-dark);
+  padding: 6px 12px;
+  border-radius: 100px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  align-self: flex-start;
+  transition: background-color 0.3s, color 0.3s;
+}
+.cta__button:hover {
+  background-color: transparent;
+  color: var(--color-text-light);
+}
+
+/* CSS for section section:contact */
+.contact__container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.contact__info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 8px 0;
+}
+.contact__info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.contact__info-icon {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+}
+.contact__info-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact__link {
+  text-decoration: underline;
+}
+.contact__map-image {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 1024px) {
+  .contact__top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background-color: var(--color-primary-bg);
+}
+.footer__container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.footer__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+.footer__logo-img {
+  width: 84px;
+  height: 44px;
+}
+.footer__nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.footer__nav-list a {
+  font-weight: 600;
+  font-size: 14px;
+}
+.footer__socials {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.footer__social-icon {
+  width: 24px;
+  height: 24px;
+}
+.footer__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer__divider {
+  border: none;
+  height: 1px;
+  background-color: var(--border-light);
+}
+.footer__credits {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.footer__legal-list {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer__legal-list a {
+  font-size: 14px;
+}
+@media (max-width: 1024px) {
+  .footer__top {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+  .footer__socials {
+    justify-content: center;
+  }
+  .footer__credits {
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="container header__container">
+    <a href="#" class="header__logo">
+      <img src="images/db4749490e09d1cbd4cbd2dd64a873d340243029.png" alt="Company Logo" class="header__logo-img">
+    </a>
+    <nav class="header__nav">
+      <ul class="header__nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#team">About</a></li>
+        <li><a href="#what-we-do">What We Do</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#team">Team</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="header__cta-button">Contact</a>
+  </div>
+</header>
+<section id="hero" class="hero">
+  <div class="container hero__container">
+    <div class="hero__content">
+      <h1 class="hero__title">Building the Future of<br>Deep-Tech & AI</h1>
+      <p class="hero__subtitle text-lg">We co-build deep-tech startups that transform dormant IP into real-world impact, across sensing, diagnostics, space, and infrastructure.</p>
+    </div>
+  </div>
+</section>
+<section id="problem" class="section">
+  <div class="container grid-two-col">
+    <div class="problem__content">
+      <div class="problem__header">
+        <h2 class="heading-lexend-m">The Problem with Deep-Tech Innovation</h2>
+        <p class="text-lg">Too many discoveries stay trapped in labs. Founders with vision often lack the support to launch.<br><br>We help turn breakthrough IP into real-world impact.</p>
+      </div>
+      <div class="problem__features">
+        <div class="problem__feature-item">
+          <img src="images/9204_62022.svg" alt="Enterprise icon" class="problem__feature-icon">
+          <h3 class="heading-lexend-s">The Challenge</h3>
+          <p class="text-md">VCs overlook deep-tech. Innovators are left stuck.</p>
+        </div>
+        <div class="problem__feature-item">
+          <img src="images/9204_62026.svg" alt="Science icon" class="problem__feature-icon">
+          <h3 class="heading-lexend-s">Our Mission</h3>
+          <p class="text-md">Bridge science and market. Help builders succeed.</p>
+        </div>
+      </div>
+    </div>
+    <div class="problem__image-wrapper">
+      <img src="images/0d2931c273436b718538d8b7c34b86207fcc59ef.png" alt="Abstract data streams" class="problem__image">
+    </div>
+  </div>
+</section>
+<section id="cofounding" class="section" style="background-color: var(--color-secondary-bg);">
+  <div class="container grid-two-col">
+    <div class="cofounding__image-wrapper">
+      <img src="images/6e3aa020843a1e71ce1d9380683bdc0179754f56.png" alt="Team working in a tech lab" class="cofounding__image">
+    </div>
+    <div class="cofounding__content">
+      <div class="cofounding__header">
+        <h2 class="heading-lexend-m">Co-Founding the Future of Deep-Tech Startups</h2>
+        <p class="text-lg">We embed with inventors to launch powerful, scalable companies.</p>
+      </div>
+      <div class="cofounding__features">
+        <div class="cofounding__feature-item">
+          <h3 class="heading-lexend-s">Our Purpose</h3>
+          <p class="text-md">Turn innovation into impact fast.</p>
+        </div>
+        <div class="cofounding__feature-item">
+          <h3 class="heading-lexend-s">Join Us</h3>
+          <p class="text-md">Build with us. Shape the future.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="what-we-do" class="section" style="background-color: var(--color-tertiary-bg);">
+  <div class="container what-we-do__container">
+    <h2 class="heading-lexend-m what-we-do__title">What We Do</h2>
+    <div class="what-we-do__grid">
+      <div class="what-we-do__item">
+        <img src="images/9205_62292.svg" alt="Co-building icon" class="what-we-do__icon">
+        <h3 class="what-we-do__item-title">Our Approach to Co-Building Innovative Solutions</h3>
+        <p class="text-md">We identify and source overlooked intellectual property to fuel groundbreaking ventures.</p>
+      </div>
+      <div class="what-we-do__item">
+        <img src="images/9205_62296.svg" alt="Partnership icon" class="what-we-do__icon">
+        <h3 class="what-we-do__item-title">Partnering with Visionary Technical Builders for Success</h3>
+        <p class="text-md">We co-found companies with talented technical builders to bring innovations to life.</p>
+      </div>
+      <div class="what-we-do__item">
+        <img src="images/9205_62300.svg" alt="AI Strategy icon" class="what-we-do__icon">
+        <h3 class="what-we-do__item-title">Leveraging AI to Enhance Operations and Efficiency</h3>
+        <p class="text-md">Our AI-driven solutions accelerate operations while empowering your team.</p>
+      </div>
+      <div class="what-we-do__item">
+        <img src="images/9205_62304.svg" alt="Fast forward icon" class="what-we-do__icon">
+        <h3 class="what-we-do__item-title">Deploying Faster with Shared Infrastructure</h3>
+        <p class="text-md">We provide the tools, systems, and support to reduce time-to-launch from years to months.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="why-stand-out" class="section">
+  <div class="container grid-two-col">
+    <div class="why-stand-out__content">
+      <div class="why-stand-out__header">
+        <h2 class="heading-lexend-l">Why We Stand Out in Deep-Tech Ventures</h2>
+        <p class="text-lg">At Amaete Venture Studios, we redefine startup co-building. Our unique approach combines deep-tech focus with hands-on collaboration from day one.</p>
+      </div>
+      <div class="why-stand-out__features">
+        <div class="why-stand-out__feature-item">
+          <img src="images/9205_62851.svg" alt="Percent icon" class="why-stand-out__feature-icon">
+          <h3 class="heading-lexend-s">Ownership Model</h3>
+          <p class="text-md">We retain 15% to 35% equity in each startup we co-build.</p>
+        </div>
+        <div class="why-stand-out__feature-item">
+          <img src="images/9205_62855.svg" alt="Integration icon" class="why-stand-out__feature-icon">
+          <h3 class="heading-lexend-s">Co-Building Approach</h3>
+          <p class="text-md">We embed from day zero, working alongside founders to launch, scale, and win faster.</p>
+        </div>
+      </div>
+    </div>
+    <div class="why-stand-out__image-wrapper">
+      <img src="images/e99540fc60b0bb65a0f0d362057c04fa3d2f6a3e.png" alt="Glowing platform" class="why-stand-out__image">
+    </div>
+  </div>
+</section>
+<section id="portfolio" class="section" style="background-color: var(--color-tertiary-bg);">
+  <div class="container portfolio__container">
+    <div class="portfolio__header">
+      <span class="portfolio__tagline">Portfolio</span>
+      <h2 class="heading-lexend-l">Innovative Projects We Are Building</h2>
+      <p class="text-lg">Explore our groundbreaking portfolio of deep-tech startups.</p>
+    </div>
+    <div class="portfolio__grid">
+      <div class="portfolio__column">
+        <div class="portfolio-card">
+          <img src="images/85bfa794687f518443a39d146ab0393f4ab1b6f8.png" alt="Lucent Robotics project image" class="portfolio-card__image">
+          <div class="portfolio-card__content">
+            <h3 class="portfolio-card__title">Lucent Robotics</h3>
+            <p class="text-md">
+  Wireless sensing transforming infrastructure, pharma, food, and supply chains.<br><br>
+  <a href="https://www.lucentrobotics.com" target="_blank">https://www.lucentrobotics.com</a>
+</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="images/4ac0fab01d965ee09ac574e5ef4bd26817a80739.png" alt="Solstyz project image" class="portfolio-card__image">
+          <div class="portfolio-card__content">
+            <h3 class="portfolio-card__title">Solstyz</h3>
+            <p class="text-md">
+  The smartwatch Apple wishes they built. Health, reimagined daily.<br><br>
+  <a href="https://solstyz.com" target="_blank">https://solstyz.com</a>
+</p>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio__column">
+        <div class="portfolio-card">
+          <img src="images/eab571fe365a96572ff02e0cae4cc5c15de4ce0f.png" alt="Loqsat project image" class="portfolio-card__image">
+          <div class="portfolio-card__content">
+            <h3 class="portfolio-card__title">Loqsat</h3>
+            <p class="text-md">
+  Satellite mesh enabling secure data flow between Earth and sky.<br><br>
+  <a href="https://loqsat.com" target="_blank">https://loqsat.com</a>
+</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="images/ee42c048a82e3fd02859e29761be2ab046fda8f1.png" alt="Spattio Labs project image" class="portfolio-card__image">
+          <div class="portfolio-card__content">
+            <h3 class="portfolio-card__title">Spattio Labs</h3>
+            <p class="text-md">
+  Real-world AI that understands space, time, and context.<br><br>
+  <a href="https://spattio.com" target="_blank">https://spattio.com</a>
+</p>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio__column">
+        <div class="portfolio-card">
+          <img src="images/67b3adbb072789e2c9a1ac3516d2f514df07dff5.png" alt="Luhmyn project image" class="portfolio-card__image">
+          <div class="portfolio-card__content">
+            <h3 class="portfolio-card__title">Luhmyn</h3>
+            <p class="text-md">
+  Non-invasive diagnostics using biosignals. Human-first health tech innovation.<br><br>
+  <a href="https://luhmyn.com" target="_blank">https://luhmyn.com</a>
+</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <img src="images/ea519adb3e93d27bf9f0ef1d3a92c57faecb4453.png" alt="BlueQor project image" class="portfolio-card__image">
+          <div class="portfolio-card__content">
+            <h3 class="portfolio-card__title">BlueQor</h3>
+            <p class="text-md">
+  Water systems so smart, they make filters look like fraud.<br><br>
+  <a href="https://blueqor.com" target="_blank">https://blueqor.com</a>
+</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="team">
+  <div class="team-member team-member--text-left">
+    <div class="team-member__content">
+      <h2 class="team-member__title">Meet<br>Amaete Umanah</h2>
+      <p class="team-member__bio text-lg">Amaete Umanah is the Investment Lead at Amaete Venture Studios, a 3x founder with experience in AI, SaaS, and IoT hardware.<br><br>Featured in CNN, TechCrunch, and VentureBeat, he has launched multiple ventures, navigated the challenges of early-stage company building, and built a global network of over 45,000 creators, founders, and investors.<br><br>Amaete leads sourcing, founder selection, and strategic support for all portfolio companies, working closely with the investment committee to evaluate and execute new ventures.</p>
+    </div>
+    <div class="team-member__image-wrapper">
+      <img src="images/5c187d23f13c56f87a285ffec857773589421318.png" alt="Portrait of Amaete Umanah" class="team-member__image">
+    </div>
+  </div>
+  <div class="team-member team-member--text-right" style="background-color: var(--color-secondary-bg);">
+    <div class="team-member__image-wrapper">
+      <img src="images/86354161c7346167689bd925fd43593ab844036f.png" alt="Abstract technology background" class="team-member__image">
+    </div>
+    <div class="team-member__content">
+      <h2 class="team-member__title">Advisors &<br>Venture Partners</h2>
+      <p class="team-member__bio text-lg">Manages all compliance and legal matters, including KYC/AML, regulatory filings, and conflict resolution for Start Funds.<br><br>Interested in backing the next wave of deep-tech companies?</p>
+    </div>
+  </div>
+</section>
+<section id="cta" class="cta section">
+  <div class="container cta__container">
+    <h2 class="heading-lexend-l">Ready to Transform Your Ideas?</h2>
+    <p class="text-lg">Let’s collaborate to bring your deep-tech innovations to life and make a real impact.</p>
+    <a href="#contact" class="cta__button">Contact</a>
+  </div>
+</section>
+<section id="contact" class="section" style="background-color: var(--color-tertiary-bg);">
+  <div class="container contact__container">
+    <div class="contact__top">
+      <div class="contact__title-wrapper">
+        <h2 class="heading-lexend-l">Get in Touch</h2>
+      </div>
+      <div class="contact__info-list">
+        <div class="contact__info-item">
+          <img src="images/9205_63139.svg" alt="Email icon" class="contact__info-icon">
+          <div class="contact__info-text">
+            <h3 class="heading-lexend-s">Email</h3>
+            <a href="mailto:founder@amaete.com" class="contact__link">founder@amaete.com</a>
+          </div>
+        </div>
+        <div class="contact__info-item">
+          <img src="images/9205_63144.svg" alt="Phone icon" class="contact__info-icon">
+          <div class="contact__info-text">
+            <h3 class="heading-lexend-s">Let’s Talk</h3>
+            <p class="text-md">We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact__info-item">
+          <img src="images/9205_63149.svg" alt="Location icon" class="contact__info-icon">
+          <div class="contact__info-text">
+            <h3 class="heading-lexend-s">Where We Build</h3>
+            <p class="text-md">Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact__map">
+      <img src="images/a841488dba30a0ab524beec72856085b8608442d.png" alt="Map of the world with data connections" class="contact__map-image">
+    </div>
+  </div>
+</section>
+<footer id="footer" class="footer">
+  <div class="container footer__container">
+    <div class="footer__top">
+      <a href="#" class="footer__logo">
+        <img src="images/db4749490e09d1cbd4cbd2dd64a873d340243029.png" alt="Company Logo" class="footer__logo-img">
+      </a>
+      <nav class="footer__nav">
+        <ul class="footer__nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#team">About Us</a></li>
+          <li><a href="#what-we-do">What We Do</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#team">Team</a></li>
+        </ul>
+      </nav>
+      <div class="footer__socials">
+        <a href="#" aria-label="LinkedIn">
+          <img src="images/9205_63266.svg" alt="LinkedIn icon" class="footer__social-icon">
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <hr class="footer__divider">
+      <div class="footer__credits">
+        <p class="text-sm">© 2025 Amaete Venture Studios. All rights reserved.</p>
+        <nav class="footer__legal-nav">
+          <ul class="footer__legal-list">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Cookie Settings</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
